@@ -1,0 +1,8 @@
+.env
+venv/
+__pycache__/
+*.pyc
+
+access.log
+firewall_rules.txt
+threat_report.json
